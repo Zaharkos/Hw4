@@ -1,0 +1,4 @@
+data/
+results/kaggle_out/
+__pycache__/
+*.pyc

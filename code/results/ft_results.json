@@ -1,0 +1,7 @@
+{
+ "ft_mamay_greedy": 0.9869281045751634,
+ "ft_mamay_sc+greedy": 0.9869281045751634,
+ "ft_gemma_greedy": 0.9869281045751634,
+ "ft_gemma_sc+greedy": 0.9869281045751634,
+ "ft_ensemble": 0.9869281045751634
+}

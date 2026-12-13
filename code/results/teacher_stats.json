@@ -1,0 +1,13 @@
+{
+ "n_train_part": 1220,
+ "n_val": 306,
+ "n_synthetic": 4350,
+ "n_sft": 6599,
+ "teacher_pot_acc_train": 0.9459016393442623,
+ "teacher_pot_acc_syn": 0.9273563218390805,
+ "teacher_cot_acc_train": 0.9172131147540984,
+ "sft_by_source": {
+  "train": 2310,
+  "synthetic": 4289
+ }
+}
